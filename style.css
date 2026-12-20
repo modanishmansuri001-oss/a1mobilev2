@@ -2797,8 +2797,8 @@ border-radius: 10px 0 0 10px;
   align-items: center;
   justify-content: flex-start;
    gap: 4px;
-padding: 12px 5px;
-margin: 10px 0;
+padding: 8px 5px;
+margin: 6px 0;
 }
 
 .register-card .register-benefit {
